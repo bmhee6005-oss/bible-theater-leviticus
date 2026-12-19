@@ -1,6 +1,6 @@
-# 말씀극장 — 레위기 1~20장 (그림·낭독)
+# 말씀극장 — 레위기 1~21장 (그림·낭독)
 
-말씀극장 성경 앱의 **레위기 1~20장** 그림과 낭독 파일만 모아 둔 저장소입니다.
+말씀극장 성경 앱의 **레위기 1~21장** 그림과 낭독 파일만 모아 둔 저장소입니다.
 앱 본체와 다른 장(창세기 1~50장·시편 23편)은 `bmhee6005-oss/bible-theater` 저장소에,
 출애굽기 1~40장은 `bmhee6005-oss/bible-theater-exodus` 저장소에 있습니다.
 
@@ -9,21 +9,21 @@
 ```
 bible-theater-leviticus/
 ├── adult/
-│   ├── images/   ← 어른용 그림 lev01_v1.jpg ~ lev20_v27.jpg
-│   └── audio/    ← 어른용 낭독 lev01_v1.mp3 ~ lev20_v27.mp3
+│   ├── images/   ← 어른용 그림 lev01_v1.jpg ~ lev21_v24.jpg
+│   └── audio/    ← 어른용 낭독 lev01_v1.mp3 ~ lev21_v24.mp3
 ├── kids/
-│   ├── images/   ← 어린이용 그림 lev01_v1.jpg ~ lev20_v27.jpg
-│   └── audio/    ← 어린이용 낭독 lev01_v1.mp3 ~ lev20_v27.mp3
+│   ├── images/   ← 어린이용 그림 lev01_v1.jpg ~ lev21_v24.jpg
+│   └── audio/    ← 어린이용 낭독 lev01_v1.mp3 ~ lev21_v24.mp3
 ├── .nojekyll     ← GitHub Pages가 파일을 그대로 내보내도록 하는 빈 파일 (지우지 마세요)
 └── README.md     ← 이 안내문
 ```
 
 - 파일 이름 규칙: `lev(장 번호 두 자리)_v(절 번호).jpg` / `.mp3`
-  예) `lev01_v5.jpg` = 레위기 1장 5절 그림, `lev14_v57.jpg` = 레위기 14장 57절 그림, `lev15_v5.jpg` = 레위기 15장 5절 그림, `lev16_v3.jpg` = 레위기 16장 3절 그림, `lev17_v3.jpg` = 레위기 17장 3절 그림, `lev18_v5.jpg` = 레위기 18장 5절 그림, `lev19_v5.jpg` = 레위기 19장 5절 그림, `lev20_v5.jpg` = 레위기 20장 5절 그림
-- 레위기 1~20장 600절 × 4종(어른용 그림·낭독, 어린이용 그림·낭독) = **2,400개 파일**
-  - 어른용 그림 600장 · 낭독 600편
-  - 어린이용 그림 600장 · 낭독 600편
-- 장별 절 수: 1장 17 · 2장 16 · 3장 17 · 4장 35 · 5장 19 · 6장 30 · 7장 38 · 8장 36 · 9장 24 · 10장 20 · 11장 47 · 12장 8 · 13장 59 · 14장 57 · 15장 33 · 16장 34 · 17장 16 · 18장 30 · 19장 37 · 20장 27
+  예) `lev01_v5.jpg` = 레위기 1장 5절 그림, `lev14_v57.jpg` = 레위기 14장 57절 그림, `lev15_v5.jpg` = 레위기 15장 5절 그림, `lev16_v3.jpg` = 레위기 16장 3절 그림, `lev17_v3.jpg` = 레위기 17장 3절 그림, `lev18_v5.jpg` = 레위기 18장 5절 그림, `lev19_v5.jpg` = 레위기 19장 5절 그림, `lev20_v5.jpg` = 레위기 20장 5절 그림, `lev21_v5.jpg` = 레위기 21장 5절 그림
+- 레위기 1~21장 624절 × 4종(어른용 그림·낭독, 어린이용 그림·낭독) = **2,496개 파일**
+  - 어른용 그림 624장 · 낭독 624편
+  - 어린이용 그림 624장 · 낭독 624편
+- 장별 절 수: 1장 17 · 2장 16 · 3장 17 · 4장 35 · 5장 19 · 6장 30 · 7장 38 · 8장 36 · 9장 24 · 10장 20 · 11장 47 · 12장 8 · 13장 59 · 14장 57 · 15장 33 · 16장 34 · 17장 16 · 18장 30 · 19장 37 · 20장 27 · 21장 24
 
 ## 인터넷 주소
 
@@ -41,6 +41,7 @@ https://bmhee6005-oss.github.io/bible-theater-leviticus/adult/images/lev17_v16.j
 https://bmhee6005-oss.github.io/bible-theater-leviticus/adult/images/lev18_v30.jpg
 https://bmhee6005-oss.github.io/bible-theater-leviticus/adult/images/lev19_v37.jpg
 https://bmhee6005-oss.github.io/bible-theater-leviticus/adult/images/lev20_v27.jpg
+https://bmhee6005-oss.github.io/bible-theater-leviticus/adult/images/lev21_v24.jpg
 https://bmhee6005-oss.github.io/bible-theater-leviticus/kids/audio/lev14_v57.mp3
 https://bmhee6005-oss.github.io/bible-theater-leviticus/kids/audio/lev15_v33.mp3
 https://bmhee6005-oss.github.io/bible-theater-leviticus/kids/audio/lev16_v34.mp3
@@ -48,8 +49,9 @@ https://bmhee6005-oss.github.io/bible-theater-leviticus/kids/audio/lev17_v16.mp3
 https://bmhee6005-oss.github.io/bible-theater-leviticus/kids/audio/lev18_v30.mp3
 https://bmhee6005-oss.github.io/bible-theater-leviticus/kids/audio/lev19_v37.mp3
 https://bmhee6005-oss.github.io/bible-theater-leviticus/kids/audio/lev20_v27.mp3
+https://bmhee6005-oss.github.io/bible-theater-leviticus/kids/audio/lev21_v24.mp3
 ```
 
-앱은 `https://bmhee6005-oss.github.io/bible-theater/` 에서 열며, 레위기 1~20장은 이 저장소에서 불러옵니다.
+앱은 `https://bmhee6005-oss.github.io/bible-theater/` 에서 열며, 레위기 1~21장은 이 저장소에서 불러옵니다.
 
 - 성경전서 개역한글판 · 재단법인 대한성서공회 (저작권 만료, 퍼블릭 도메인)
